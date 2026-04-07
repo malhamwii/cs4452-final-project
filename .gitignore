@@ -1,0 +1,20 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor/system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large local assets and experiment artifacts
+data/
+outputs/
+outputs_seed_*/
+
+# Notebook/checkpoint caches
+.ipynb_checkpoints/
+
+# Ignore local Copilot metadata
+.github/
